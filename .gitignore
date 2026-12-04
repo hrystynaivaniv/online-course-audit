@@ -1,0 +1,10 @@
+_internal/
+_restricted/
+_snapshot/
+*.csv
+*.json
+*.log
+.env
+llm.py
+__pycache__/
+.DS_Store
